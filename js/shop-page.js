@@ -12,6 +12,8 @@
   const status = document.querySelector(".shop-page__status");
   const sort = document.querySelector(".sort select");
   const { img, money } = Store;
+  // Names shown on this site in place of the collection's Shopify title.
+  const TITLES = { "black-friday-deals": "Shop deals" };
 
   // Highlight the collection being shown.
   for (const chip of document.querySelectorAll(".chips a")) {
@@ -186,8 +188,9 @@
         document.title = `Search: ${query} – Mr. Sunshine’s`;
       } else {
         products = collection.products;
-        title.textContent = collection.title || title.textContent;
-        document.title = `${collection.title || "Shop all"} – Mr. Sunshine’s`;
+        const name = TITLES[handle] || collection.title;
+        title.textContent = name || title.textContent;
+        document.title = `${name || "Shop all"} – Mr. Sunshine’s`;
       }
       render();
     })

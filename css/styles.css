@@ -127,7 +127,7 @@ h1 { flex: none; font-size: clamp(3rem, 8.2vw, 8.5rem); line-height: .88; }
   .lineup li:hover, .lineup li:focus-within { flex-grow: 1.7; }
 }
 
-/* Black Friday */
+/* Deals */
 .friday { --dangle: clamp(88px, 12vw, 190px); display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 5vw, 80px); align-items: center; padding: var(--pad) var(--gut); }
 /* The figure hangs over the next section; "difference" flips its lines to dark on the bone */
 .friday__art { position: relative; z-index: 2; align-self: end; margin-bottom: calc((var(--pad) + var(--dangle)) * -1); mix-blend-mode: difference; pointer-events: none; }
@@ -520,9 +520,9 @@ h1 { flex: none; font-size: clamp(3rem, 8.2vw, 8.5rem); line-height: .88; }
 
 @media (max-width: 899px) {
   .friday, .blanket, .about { grid-template-columns: 1fr; }
+  .friday { --dangle: 22vw; }
   .blanket__photo img { max-height: 120vw; }
   /* One column: the figure comes after the deals, and the next heading clears its feet */
-  .friday { --dangle: 22vw; }
   .prints { padding-top: calc(var(--pad) + 22vw); }
   .collections h2 { padding-right: 36vw; }
   .print--bug { translate: 0 -92%; } /* on the cream, clear of the photo */
